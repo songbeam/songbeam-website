@@ -331,9 +331,10 @@ test("defines the official store directory dialog", async () => {
   assert.match(source, /臺中市南區樹德里建國北路一段110號\(誠愛樓 1F杏一美食生活廣場\)/);
   assert.match(source, /\{ name: "醫療院所", en: "MEDICAL INSTITUTIONS", stores: medicalStores \}/);
   assert.match(source, /name: "田中館", address: "彰化縣田中鎮北路里新福路43號", tags: \["可刷卡"\]/);
-  const dealerNames = ["律倫企業有限公司", "康裕網路行銷有限公司(茉莉床單)", "璽品屋國際有限公司", "貝里恩有限公司", "家禾傢俱行(睡眠工藝)", "東城精品寢飾生活館", "愛豐健康股份有限公司", "美閣典藏家具行", "雅茲寢飾生活館", "御鋒木器行(御鋒家具)", "薇閣寢飾行"];
+  const dealerNames = ["律倫企業有限公司", "康裕網路行銷有限公司(茉莉床單)", "璽品屋國際有限公司", "貝里恩有限公司", "家禾傢俱行(睡眠工藝)", "東城精品寢飾生活館", "愛豐健康股份有限公司", "岱興家居館", "美閣典藏家具行", "雅茲寢飾生活館", "御鋒木器行(御鋒家具)", "薇閣寢飾行"];
   for (const dealer of dealerNames) assert.ok(source.includes(dealer), `${dealer} should be listed as a dealer`);
-  assert.equal((source.match(/tags: \["經銷商"\]/g) || []).length, 15);
+  assert.match(source, /name: "岱興家居館", displayName: "岱興家居館", address: "彰化縣員林鎮新生路159號", tags: \["經銷商"\]/);
+  assert.equal((source.match(/tags: \["經銷商"\]/g) || []).length, 16);
   assert.doesNotMatch(source, /聯絡方式|02-25023383|0968-139507/);
   assert.doesNotMatch(source, /門市資料依上品寢具官方網站目前刊載內容整理/);
   assert.doesNotMatch(source, /songbeam\.com\.tw\/v2\/Shop\/StoreList\/38775|查看官方門市頁/);

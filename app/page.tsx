@@ -574,6 +574,7 @@ const dealers: StoreLocation[] = [
   { name: "亞梭傢俬國際股份有限公司－新竹巨城", displayName: "亞梭傢俬國際股份有限公司", address: "新竹市東區復中里中央路239號號5樓(新竹巨城)", tags: ["經銷商"] },
   { name: "東城精品寢飾生活館", displayName: "東城精品寢飾生活館", address: "臺中市沙鹿區鹿寮里福星路6號", tags: ["經銷商"] },
   { name: "愛豐健康股份有限公司", displayName: "愛豐健康股份有限公司", address: "臺中市豐原區東勢里中興路61號", tags: ["經銷商"] },
+  { name: "岱興家居館", displayName: "岱興家居館", address: "彰化縣員林鎮新生路159號", tags: ["經銷商"] },
   { name: "美閣典藏家具行", displayName: "美閣典藏家具行", address: "嘉義市西區世賢路一段334號", tags: ["經銷商"] },
   { name: "台南文化店  荷蘭英黛爾", displayName: "台南文化店  荷蘭英黛爾", address: "臺南市東區忠孝里崇明路286號", tags: ["經銷商"] },
   { name: "雅茲寢飾生活館", displayName: "雅茲寢飾生活館", address: "高雄市小港區六苓里漢民路686號", tags: ["經銷商"] },
